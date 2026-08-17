@@ -19,7 +19,7 @@ def add_task(task):
 def update_task(code, updated_fields):
     for task in tasks:
         if task["code"] == code:
-            task["status"] = "בוצע"
+            task.update(updated_fields)
             return task
     return None
 
